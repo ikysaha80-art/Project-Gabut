@@ -163,6 +163,12 @@
   }
 }
 @layer utilities {
+  .block {
+    display: block;
+  }
+  .contents {
+    display: contents;
+  }
   .bg-slate-600 {
     background-color: var(--color-slate-600);
   }
