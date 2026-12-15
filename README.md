@@ -62,13 +62,15 @@ Lalu buka `http://localhost:3000` di browser.
 <!-- TREE:START -->
 ```
 webgabut/
-├── index.html
-├── css/
+├── public/
+│   ├── index.html
 │   └── style.css
-├── js/
-│   └── script.js
-├── assets/
-│   └── images/
+├── src/
+│   └── css/
+│       └── input.css
+├── LICENSE
+├── package-lock.json
+├── package.json
 └── README.md
 ```
 <!-- TREE:END -->
