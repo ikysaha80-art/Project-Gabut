@@ -59,6 +59,7 @@ Lalu buka `http://localhost:3000` di browser.
 
 ## 📁 Struktur Folder
 
+<!-- TREE:START -->
 ```
 webgabut/
 ├── index.html
@@ -70,6 +71,7 @@ webgabut/
 │   └── images/
 └── README.md
 ```
+<!-- TREE:END -->
 
 ## 🤝 Kontribusi
 
