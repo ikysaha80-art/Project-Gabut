@@ -1,0 +1,30 @@
+{
+ "dependencies": {
+  "@tailwindcss/cli": "^4.3.5",
+  "tailwindcss": "^4.3.5"
+ },
+ "allowScripts": {
+  "@parcel/watcher@2.6.0": true
+ },
+ "name": "webproject",
+ "version": "1.0.0",
+ "description": "> Website santai nan absurd. Gabut? Buka aja.",
+ "main": "index.js",
+ "devDependencies": {},
+ "scripts": {
+  "test": "echo \"Error: no test specified\" && exit 1",
+  "dev": "npx @tailwindcss/cli -i ./src/css/input.css -o ./public/style.css --watch"
+ },
+ "repository": {
+  "type": "git",
+  "url": "git+https://github.com/ikysaha80-art/webgabut.git"
+ },
+ "keywords": [],
+ "author": "",
+ "license": "ISC",
+ "type": "commonjs",
+ "bugs": {
+  "url": "https://github.com/ikysaha80-art/webgabut/issues"
+ },
+ "homepage": "https://github.com/ikysaha80-art/webgabut#readme"
+}
