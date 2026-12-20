@@ -15,7 +15,7 @@
 
 - 🎲 Konten random yang bikin penasaran
 - 🎮 Mini game / interaksi ringan
-- 📱 Tampilan responsif (desktop & mobile)
+- 📱 Tampilan responsif desktop, mobile nanti aja kalo ga malas🗿
 - ⚡ Ringan dan cepat dimuat
 
 
