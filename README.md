@@ -61,9 +61,13 @@ Lalu buka `http://localhost:3000` di browser.
 
 <!-- TREE:START -->
 ```
-webgabut/
+Project-Gabut/
 ├── public/
+│   ├── properti/
+│   │   ├── gambar/
+│   │   └── svg/
 │   ├── index.html
+│   ├── porfolio.html
 │   └── style.css
 ├── src/
 │   └── css/
