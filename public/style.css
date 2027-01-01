@@ -10,6 +10,7 @@
       "Courier New", monospace;
     --color-mist-200: oklch(92.5% 0.005 214.3);
     --color-mist-500: oklch(56% 0.021 213.5);
+    --color-mist-600: oklch(45% 0.017 213.2);
     --color-mist-700: oklch(37.8% 0.015 216);
     --color-white: #fff;
     --spacing: 0.25rem;
@@ -186,12 +187,6 @@
   }
 }
 @layer utilities {
-  .absolute {
-    position: absolute;
-  }
-  .bottom-1 {
-    bottom: var(--spacing);
-  }
   .container {
     width: 100%;
     @media (width >= 40rem) {
@@ -223,29 +218,17 @@
   .mt-2 {
     margin-top: calc(var(--spacing) * 2);
   }
-  .mt-3 {
-    margin-top: calc(var(--spacing) * 3);
-  }
-  .mt-5 {
-    margin-top: calc(var(--spacing) * 5);
-  }
   .mt-6 {
     margin-top: calc(var(--spacing) * 6);
-  }
-  .mt-7 {
-    margin-top: calc(var(--spacing) * 7);
   }
   .mt-8 {
     margin-top: calc(var(--spacing) * 8);
   }
-  .mt-10 {
-    margin-top: calc(var(--spacing) * 10);
-  }
-  .mt-20 {
-    margin-top: calc(var(--spacing) * 20);
-  }
   .mt-26 {
     margin-top: calc(var(--spacing) * 26);
+  }
+  .mt-auto {
+    margin-top: auto;
   }
   .mr-3 {
     margin-right: calc(var(--spacing) * 3);
@@ -286,9 +269,6 @@
   }
   .items-center {
     align-items: center;
-  }
-  .justify-between {
-    justify-content: space-between;
   }
   .justify-center {
     justify-content: center;
@@ -370,10 +350,6 @@
     --tw-font-weight: var(--font-weight-semibold);
     font-weight: var(--font-weight-semibold);
   }
-  .font-thin {
-    --tw-font-weight: var(--font-weight-thin);
-    font-weight: var(--font-weight-thin);
-  }
   .tracking-tight {
     --tw-tracking: var(--tracking-tight);
     letter-spacing: var(--tracking-tight);
@@ -385,6 +361,9 @@
   .tracking-wide {
     --tw-tracking: var(--tracking-wide);
     letter-spacing: var(--tracking-wide);
+  }
+  .text-mist-600 {
+    color: var(--color-mist-600);
   }
   .text-mist-700 {
     color: var(--color-mist-700);
@@ -434,14 +413,20 @@
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
   }
   @media (width >= 40rem) {
-    .sm\:mt-1 {
-      margin-top: var(--spacing);
+    .sm\:mt-17 {
+      margin-top: calc(var(--spacing) * 17);
     }
-    .sm\:mt-11 {
-      margin-top: calc(var(--spacing) * 11);
+    .sm\:mt-20 {
+      margin-top: calc(var(--spacing) * 20);
     }
   }
   @media (width >= 48rem) {
+    .md\:mt-9 {
+      margin-top: calc(var(--spacing) * 9);
+    }
+    .md\:mt-10 {
+      margin-top: calc(var(--spacing) * 10);
+    }
     .md\:mt-20 {
       margin-top: calc(var(--spacing) * 20);
     }
