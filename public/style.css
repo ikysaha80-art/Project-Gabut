@@ -227,6 +227,12 @@
   .mt-26 {
     margin-top: calc(var(--spacing) * 26);
   }
+  .mt-27 {
+    margin-top: calc(var(--spacing) * 27);
+  }
+  .mt-30 {
+    margin-top: calc(var(--spacing) * 30);
+  }
   .mr-3 {
     margin-right: calc(var(--spacing) * 3);
   }
