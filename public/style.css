@@ -12,6 +12,7 @@
     --color-mist-500: oklch(56% 0.021 213.5);
     --color-mist-600: oklch(45% 0.017 213.2);
     --color-mist-700: oklch(37.8% 0.015 216);
+    --color-mist-800: oklch(27.5% 0.011 216.9);
     --color-white: #fff;
     --spacing: 0.25rem;
     --container-2xl: 42rem;
@@ -367,6 +368,9 @@
   }
   .text-mist-700 {
     color: var(--color-mist-700);
+  }
+  .text-mist-800 {
+    color: var(--color-mist-800);
   }
   .text-white {
     color: var(--color-white);
