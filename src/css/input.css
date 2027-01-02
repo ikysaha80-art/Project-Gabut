@@ -5,11 +5,31 @@
 	padding-inline: 1rem;
 }
 
-@theme {
-  --font-Fraunces: "Fraunces", serif;
-  --font-Nunito: "Nunito", sans-serif;
+@utility bg-line {
+	background-image: repeating-linear-gradient(
+     transparent 0 31px, /* 31px kosong */
+	   #cddcf2 31px 32px /* 1px garis */
+	);
+	line-height: 32px;
+}
 
+@utility bg-darkLine {
+	background-image: repeating-linear-gradient(
+      transparent 0 31px,
+      #2a3a63 31px 32px
+     );
+	  line-height: 32px;
+}
+
+@theme {
+	/* font */
+  --font-Fraunces: 'Fraunces', serif;
+  --font-Nunito: 'Nunito', sans-serif;
+  --font-Inter: 'Inter', sans-serif;
+
+  /* shadow */
   --shadow-hard:  5px 5px 0 0 #000;
 
+  /* animasi */
   --animate-spin-slow: spin 6s linear infinite;
 }
